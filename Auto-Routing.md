@@ -9,7 +9,7 @@
 <br>
 
 <div dir="rtl" style="text-align: right;">
-<h3><strong><span dir="ltr">1. Default Mode</span></strong></h3>
+<h3><strong>۱. <span dir="ltr">Default Mode</span></strong></h3>
 </div>
 
 **مناسب برای اکثر کاربران**
@@ -30,7 +30,7 @@
 <br>
 
 <div dir="rtl" style="text-align: right;">
-<h3><strong><span dir="ltr">2. WARP Fallback Mode</span></strong></h3>
+<h3><strong>۲. <span dir="ltr">WARP Fallback Mode</span></strong></h3>
 </div>
 
 **مناسب برای سناریوهایی که می‌خواهید بیشتر از WARP استفاده شود**
@@ -44,7 +44,7 @@
 <br>
 
 <div dir="rtl" style="text-align: right;">
-<h3><strong><span dir="ltr">3. Server Fallback Mode</span></strong></h3>
+<h3><strong>۳. <span dir="ltr">Server Fallback Mode</span></strong></h3>
 </div>
 
 **مناسب برای سناریوهایی که می‌خواهید بیشتر از Server استفاده شود**
@@ -60,7 +60,7 @@
 ## جزئیات فنی
 
 ### به‌روزرسانی GFWList
-مسیریابی خودکار به پایگاه داده محلی GFWList متکی است. می‌توانید از طریق رابط کاربری، به‌روزرسانی را به صورت دستی اجرا کنید تا جدیدترین لیست دامنه‌هایمسدودشده را دریافت کنید.
+مسیریابی خودکار به پایگاه داده محلی GFWList متکی است. می‌توانید از طریق رابط کاربری، به‌روزرسانی را به صورت دستی اجرا کنید تا جدیدترین لیست دامنه‌های مسدودشده را دریافت کنید.
 
 ### تشخیص خودکار کلودفلر
 نرم‌افزار به طور خودکار دامنه‌های متعلق به زیرساخت کلودفلر را شناسایی کرده و اولویت را به اعمال استراتژی تزریق ECH می‌دهد.
