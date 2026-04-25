@@ -7,7 +7,7 @@
 <br>
 
 <div dir="rtl" style="text-align: right;">
-<h3><strong><span dir="ltr">1. Transparent (Direct)</span></strong></h3>
+<h3><strong>۱. <span dir="ltr">Transparent (Direct)</span></strong></h3>
 </div>
 
 - **معماری:**  
@@ -19,7 +19,7 @@
 <br>
 
 <div dir="rtl" style="text-align: right;">
-<h3><strong><span dir="ltr">2. MITM (Intermediate)</span></strong></h3>
+<h3><strong>۲. <span dir="ltr">MITM (Intermediate)</span></strong></h3>
 </div>
 
 - **معماری:**  
@@ -37,7 +37,7 @@
 <br>
 
 <div dir="rtl" style="text-align: right;">
-<h3><strong><span dir="ltr">3. QUIC (HTTP/3 Replay)</span></strong></h3>
+<h3><strong>۳. <span dir="ltr">QUIC (HTTP/3 Replay)</span></strong></h3>
 </div>
 
 - **معماری:**  
@@ -52,7 +52,7 @@
 <br>
 
 <div dir="rtl" style="text-align: right;">
-<h3><strong><span dir="ltr">4. TLS-RF (TLS Fragmentation)</span></strong></h3>
+<h3><strong>۴. <span dir="ltr">TLS-RF (TLS Fragmentation)</span></strong></h3>
 </div>
 
 - **معماری:**  
@@ -71,7 +71,7 @@
 <br>
 
 <div dir="rtl" style="text-align: right;">
-<h3><strong><span dir="ltr">5. Server (Reverse Proxy Relay)</span></strong></h3>
+<h3><strong>۵. <span dir="ltr">Server (Reverse Proxy Relay)</span></strong></h3>
 </div>
 
 - **معماری:**  
@@ -88,7 +88,7 @@
 <br>
 
 <div dir="rtl" style="text-align: right;">
-<h3><strong><span dir="ltr">6. WARP (Masque Tunnel Acceleration)</span></strong></h3>
+<h3><strong>۶. <span dir="ltr">WARP (Masque Tunnel Acceleration)</span></strong></h3>
 </div>
 
 - **معماری:**  
